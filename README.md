@@ -22,6 +22,7 @@ Built with Next.js 16 (App Router), React 19 and Lenis smooth scrolling. Every p
 - Artworks: `src/content/works.ts` (title, statement, size, year, availability, threads, image).
 - Name, contact details, exhibitions: `src/content/site.ts`.
 - Images live in `src/assets/works/` (imported statically for blur placeholders); video in `public/media/`.
+- Image optimisation is turned off (`images.unoptimized` in `next.config.ts`) because the Vercel account has used up its Image Optimization quota. Keep new images around 1600px on the long edge and under ~400 KB.
 
 To add a work, drop a JPG into `src/assets/works/`, import it in `works.ts` and add an entry. A page is generated for it automatically.
 

@@ -58,7 +58,7 @@ export default async function WorkPage({ params }: PageProps<"/works/[slug]">) {
         </nav>
         <div className="work__grid">
           <figure className="work__figure">
-            <Image src={w.image} alt={`${title} by ${site.name}`} sizes="(max-width: 900px) 100vw, 56vw" placeholder="blur" priority quality={85} />
+            <Image src={w.image} alt={`${title} by ${site.name}`} sizes="(max-width: 900px) 100vw, 56vw" placeholder="blur" priority />
           </figure>
           <article className="work__text">
             {w.series && <p className="eyebrow">From the series · {w.series}</p>}

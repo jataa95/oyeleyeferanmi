@@ -2,7 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    qualities: [75, 85],
+    // The Vercel account's Image Optimization quota is used up (requests return 402),
+    // so serve the pre-sized JPGs in src/assets directly instead of through /_next/image.
+    unoptimized: true,
   },
 };
 

@@ -40,7 +40,7 @@ export function Details() {
           {details.map((d, i) => (
             <Reveal key={d.title} className="detail" delay={i * 90}>
               <div className="detail__lens" style={{ "--focus": d.focus, "--zoom": d.zoom } as React.CSSProperties}>
-                <Image src={d.work.image} alt={`Detail of ${d.work.title}`} fill sizes="(max-width: 900px) 90vw, 30vw" quality={85} />
+                <Image src={d.work.image} alt={`Detail of ${d.work.title}`} fill sizes="(max-width: 900px) 90vw, 30vw" />
                 <span className="detail__tag">from {d.work.title}</span>
               </div>
               <h3>{d.title}</h3>
